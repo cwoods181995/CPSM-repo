@@ -3,6 +3,7 @@ Checkpoints are built and tested offline. Only v4.0 is published to GitHub.
 
 ## v4.0.1 · 2026-12-14
 - Kestrel case made industry-neutral: now Kestrel Manufacturing Co., a generic engineering-heavy manufacturer, with no product line or industry named
+- Blueprint task descriptions rewritten so none shares more than three consecutive words with ISM's handbook; trademark notices added for ICC (Incoterms) and ISM (PMI, Report On Business)
 - Question A04 (make-or-buy) reworded to state which fixed overhead continues, with the $16 trap explained
 
 ## v4.0 · 2026-12-11 · First public release

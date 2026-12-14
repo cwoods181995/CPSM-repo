@@ -15,7 +15,7 @@ CPSM.sections = [
   { id: "A", exam: "core", name: "Sourcing", q: 33, color: "#1f5fa8", tasks: [
     ["1-A-1", 3, "Assess stakeholder needs, make-vs-buy and set sourcing goals"],
     ["1-A-2", 2, "Judge whether internal customer requests are feasible"],
-    ["1-A-3", 3, "Analyze potential sources of products and services"],
+    ["1-A-3", 3, "Find and screen possible suppliers for a need"],
     ["1-A-4", 3, "Assess sourcing risks and plan mitigations"],
     ["1-A-5", 3, "Pick the buying method from cost, timing, contracts and competition"],
     ["1-A-6", 2, "Run the analyses behind a sourcing strategy"],
@@ -36,7 +36,7 @@ CPSM.sections = [
     ["1-C-3", 8, "Lead and support supplier negotiations"]] },
   { id: "D", exam: "core", name: "Legal and Contractual", q: 20, color: "#6b4fa0", tasks: [
     ["1-D-1", 4, "Oversee contract drafting within law and policy"],
-    ["1-D-2", 4, "Get legal and stakeholder review of contracts"],
+    ["1-D-2", 4, "Route contracts through Legal and affected teams before signing"],
     ["1-D-3", 4, "Build and follow legal-compliance processes"],
     ["1-D-4", 4, "Award contracts"],
     ["1-D-5", 4, "Administer contracts and POs through their lifecycle"]] },
@@ -47,13 +47,13 @@ CPSM.sections = [
     ["1-E-4", 2, "Liaise between suppliers and internal functions"],
     ["1-E-5", 2, "Remove supplier constraints and add value"],
     ["1-E-6", 3, "Run business reviews and evaluate performance against KPIs"],
-    ["1-E-7", 2, "Develop supplier capability and innovation"],
+    ["1-E-7", 2, "Grow what suppliers can do and tap their new ideas"],
     ["1-E-8", 2, "Resolve invoice and payment disputes"],
     ["1-E-9", 3, "Manage supplier risk and compliance"],
     ["1-E-10", 2, "Develop supplier exit strategies"]] },
   { id: "F", exam: "core", name: "Cost and Price Management", q: 23, color: "#0f7c8c", tasks: [
     ["1-F-1", 5, "Analyze spend to set category strategies"],
-    ["1-F-2", 4, "Run cost and price analyses, including FX and hedging"],
+    ["1-F-2", 4, "Break down costs and prices; manage currency and hedging exposure"],
     ["1-F-3", 4, "Evaluate price indices and build price adjustment formulas"],
     ["1-F-4", 5, "Build cost programs aligned with profit strategy"],
     ["1-F-5", 5, "Track and validate savings and cost avoidance"]] },
@@ -63,9 +63,9 @@ CPSM.sections = [
     ["1-G-3", 2, "Evaluate supply chain finance and dynamic discounting"],
     ["1-G-4", 2, "Define data models for finance data"],
     ["1-G-5", 3, "Develop purchase, working capital and cash flow strategies"],
-    ["1-G-6", 2, "Assess and monitor supplier financial health"],
-    ["1-G-7", 2, "Develop supplier cost-improvement strategies"],
-    ["1-G-8", 3, "Optimize working capital through terms and inventory"]] }
+    ["1-G-6", 2, "Track how financially sound suppliers are"],
+    ["1-G-7", 2, "Plan ways for suppliers to take cost out"],
+    ["1-G-8", 3, "Free up cash with better payment terms and leaner stock"]] }
 ];
 
 // Question helper: each row is [id, task, difficulty 1-3, stem, options[4], answerIndex, explanation].

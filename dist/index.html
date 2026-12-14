@@ -179,7 +179,7 @@ CPSM.sections = [
   { id: "A", exam: "core", name: "Sourcing", q: 33, color: "#1f5fa8", tasks: [
     ["1-A-1", 3, "Assess stakeholder needs, make-vs-buy and set sourcing goals"],
     ["1-A-2", 2, "Judge whether internal customer requests are feasible"],
-    ["1-A-3", 3, "Analyze potential sources of products and services"],
+    ["1-A-3", 3, "Find and screen possible suppliers for a need"],
     ["1-A-4", 3, "Assess sourcing risks and plan mitigations"],
     ["1-A-5", 3, "Pick the buying method from cost, timing, contracts and competition"],
     ["1-A-6", 2, "Run the analyses behind a sourcing strategy"],
@@ -200,7 +200,7 @@ CPSM.sections = [
     ["1-C-3", 8, "Lead and support supplier negotiations"]] },
   { id: "D", exam: "core", name: "Legal and Contractual", q: 20, color: "#6b4fa0", tasks: [
     ["1-D-1", 4, "Oversee contract drafting within law and policy"],
-    ["1-D-2", 4, "Get legal and stakeholder review of contracts"],
+    ["1-D-2", 4, "Route contracts through Legal and affected teams before signing"],
     ["1-D-3", 4, "Build and follow legal-compliance processes"],
     ["1-D-4", 4, "Award contracts"],
     ["1-D-5", 4, "Administer contracts and POs through their lifecycle"]] },
@@ -211,13 +211,13 @@ CPSM.sections = [
     ["1-E-4", 2, "Liaise between suppliers and internal functions"],
     ["1-E-5", 2, "Remove supplier constraints and add value"],
     ["1-E-6", 3, "Run business reviews and evaluate performance against KPIs"],
-    ["1-E-7", 2, "Develop supplier capability and innovation"],
+    ["1-E-7", 2, "Grow what suppliers can do and tap their new ideas"],
     ["1-E-8", 2, "Resolve invoice and payment disputes"],
     ["1-E-9", 3, "Manage supplier risk and compliance"],
     ["1-E-10", 2, "Develop supplier exit strategies"]] },
   { id: "F", exam: "core", name: "Cost and Price Management", q: 23, color: "#0f7c8c", tasks: [
     ["1-F-1", 5, "Analyze spend to set category strategies"],
-    ["1-F-2", 4, "Run cost and price analyses, including FX and hedging"],
+    ["1-F-2", 4, "Break down costs and prices; manage currency and hedging exposure"],
     ["1-F-3", 4, "Evaluate price indices and build price adjustment formulas"],
     ["1-F-4", 5, "Build cost programs aligned with profit strategy"],
     ["1-F-5", 5, "Track and validate savings and cost avoidance"]] },
@@ -227,9 +227,9 @@ CPSM.sections = [
     ["1-G-3", 2, "Evaluate supply chain finance and dynamic discounting"],
     ["1-G-4", 2, "Define data models for finance data"],
     ["1-G-5", 3, "Develop purchase, working capital and cash flow strategies"],
-    ["1-G-6", 2, "Assess and monitor supplier financial health"],
-    ["1-G-7", 2, "Develop supplier cost-improvement strategies"],
-    ["1-G-8", 3, "Optimize working capital through terms and inventory"]] }
+    ["1-G-6", 2, "Track how financially sound suppliers are"],
+    ["1-G-7", 2, "Plan ways for suppliers to take cost out"],
+    ["1-G-8", 3, "Free up cash with better payment terms and leaner stock"]] }
 ];
 
 // Question helper: each row is [id, task, difficulty 1-3, stem, options[4], answerIndex, explanation].
@@ -1692,18 +1692,18 @@ CPSM.addQ([
 CPSM.sections.push(
   { id: "IA", exam: "integration", name: "Supply Chain Strategy", q: 30, color: "#1f5fa8", tasks: [
     ["2-A-1", 8, "Align supply chain activities with organizational strategy"],
-    ["2-A-2", 7, "Structure the supply chain to fit the business strategy"],
+    ["2-A-2", 7, "Shape the supply network around what the business is trying to win on"],
     ["2-A-3", 8, "Run a material, product or service standardization program"],
-    ["2-A-4", 7, "Balance planning, scheduling and inventory to use resources well"]] },
+    ["2-A-4", 7, "Coordinate plans, schedules and stock so capacity isn't wasted"]] },
   { id: "IB", exam: "integration", name: "S&OP: Demand Planning", q: 13, color: "#2b8a6e", tasks: [
-    ["2-B-1", 7, "Use sales, inventory and capacity forecasts in production planning"],
+    ["2-B-1", 7, "Turn demand, stock and capacity outlooks into a materials plan"],
     ["2-B-2", 6, "Conduct demand planning"]] },
   { id: "IC", exam: "integration", name: "S&OP: Supply Planning", q: 23, color: "#c0392b", tasks: [
-    ["2-C-1", 5, "Report market conditions, benchmarks and trends internally"],
+    ["2-C-1", 5, "Brief colleagues on supply market trends and benchmarks"],
     ["2-C-2", 5, "Build supply forecasts reflecting economic and technology trends"],
-    ["2-C-3", 4, "Plan and communicate sourcing strategies from forecasts"],
-    ["2-C-4", 5, "Manage forecast data and confirm supplier capacity"],
-    ["2-C-5", 4, "Calculate and report forecast accuracy"]] },
+    ["2-C-3", 4, "Turn forecasts into buying plans and share them"],
+    ["2-C-4", 5, "Keep forecast data current and check suppliers can keep up"],
+    ["2-C-5", 4, "Measure how far forecasts miss, and share the results"]] },
   { id: "ID", exam: "integration", name: "S&OP: Product and Service", q: 15, color: "#6b4fa0", tasks: [
     ["2-D-1", 5, "Review products and services against marketing strategy"],
     ["2-D-2", 5, "Coordinate product and service demand strategies"],
@@ -1714,24 +1714,24 @@ CPSM.sections.push(
     ["2-E-3", 4, "Optimize inventory placement across regions"]] },
   { id: "IF", exam: "integration", name: "Quality Management", q: 23, color: "#0f7c8c", tasks: [
     ["2-F-1", 5, "Develop quality scorecard measures for stakeholders"],
-    ["2-F-2", 4, "Develop and run a supplier quality certification program"],
+    ["2-F-2", 4, "Set up and keep running a program that certifies supplier quality"],
     ["2-F-3", 5, "Implement continuous improvement across the supply chain"],
-    ["2-F-4", 5, "Monitor compliance with quality-related SLAs"],
-    ["2-F-5", 4, "Conduct acceptance testing and quality audits"]] },
+    ["2-F-4", 5, "Check suppliers meet the quality levels in their service agreements"],
+    ["2-F-5", 4, "Inspect incoming goods and audit against quality requirements"]] },
   { id: "IG", exam: "integration", name: "Logistics, Transportation and Distribution", q: 20, color: "#8a3b62", tasks: [
     ["2-G-1", 3, "Design logistics policies that meet legal requirements"],
-    ["2-G-2", 2, "Manage transportation invoicing and documentation compliance"],
+    ["2-G-2", 2, "Keep freight bills and shipping paperwork accurate and lawful"],
     ["2-G-3", 3, "Optimize logistics operations for material flow"],
     ["2-G-4", 2, "Analyze transport modes and trends for cost efficiency"],
     ["2-G-5", 2, "Apply technology across the internal and external network"],
-    ["2-G-6", 2, "Design the distribution network to support the business model"],
+    ["2-G-6", 2, "Lay out warehouses and flows to suit how the company sells"],
     ["2-G-7", 2, "Define and monitor logistics performance metrics"],
-    ["2-G-8", 2, "Develop or implement an inventory management system"],
-    ["2-G-9", 2, "Coordinate and monitor movement of equipment and assets"]] },
+    ["2-G-8", 2, "Set up or improve how stock is tracked and controlled"],
+    ["2-G-9", 2, "Track where equipment and company assets move"]] },
   { id: "IH", exam: "integration", name: "Program and Project Management", q: 13, color: "#4a6b2a", tasks: [
     ["2-H-1", 4, "Determine supply management's role in a project"],
     ["2-H-2", 3, "Define project scope and deliverables in a detailed plan"],
-    ["2-H-3", 3, "Execute the plan and manage its performance"],
+    ["2-H-3", 3, "Carry out the project and track it against plan"],
     ["2-H-4", 3, "Confirm closing deliverables are met"]] }
 );
 
@@ -2766,8 +2766,8 @@ CPSM.sections.push(
   { id: "LA", exam: "leadership", name: "Strategy Development", q: 30, color: "#1f5fa8", tasks: [
     ["3-A-1", 6, "Apply strategic planning across development and execution"],
     ["3-A-2", 6, "Build stakeholder relationships that keep goals aligned"],
-    ["3-A-3", 6, "Help manage the organization's budget performance"],
-    ["3-A-4", 6, "Create, update and support business plans and procedures"],
+    ["3-A-3", 6, "Keep supply spending on budget and explain variances"],
+    ["3-A-4", 6, "Write and maintain plans, policies and procedures for the function"],
     ["3-A-5", 6, "Advise on supply chain issues in mergers and divestitures"]] },
   { id: "LB", exam: "leadership", name: "Stakeholder Engagement", q: 27, color: "#2b8a6e", tasks: [
     ["3-B-1", 5, "Evaluate supplier relationships to improve results"],
@@ -2779,28 +2779,28 @@ CPSM.sections.push(
   { id: "LC", exam: "leadership", name: "Talent Development and Coaching", q: 27, color: "#c0392b", tasks: [
     ["3-C-1", 5, "Benchmark and adjust the supply organization's structure"],
     ["3-C-2", 4, "Revise the role mix to fit the organizational plan"],
-    ["3-C-3", 5, "Set department and individual performance criteria"],
+    ["3-C-3", 5, "Decide how the team and each person will be judged"],
     ["3-C-4", 4, "Manage hiring, development, retention, promotion and dismissal"],
     ["3-C-5", 5, "Provide training, mentoring and coaching"],
-    ["3-C-6", 4, "Build and manage a succession plan"]] },
+    ["3-C-6", 4, "Prepare successors for key roles"]] },
   { id: "LD", exam: "leadership", name: "Systems Capability and Technology", q: 18, color: "#6b4fa0", tasks: [
     ["3-D-1", 6, "Build a digital roadmap with measurable improvements"],
     ["3-D-2", 6, "Track technology markets and emerging capabilities against goals"],
     ["3-D-3", 6, "Use technology-driven processes for data-based decisions"]] },
   { id: "LE", exam: "leadership", name: "Risk Management", q: 30, color: "#b7791f", tasks: [
-    ["3-E-1", 4, "Develop and manage a supply management risk program"],
+    ["3-E-1", 4, "Run a program to find, rank and reduce supply risks"],
     ["3-E-2", 3, "Match mitigation to risk tolerance and continuity needs"],
-    ["3-E-3", 4, "Ensure compliant storage and disposal of regulated materials"],
+    ["3-E-3", 4, "Handle hazardous materials storage and disposal within the rules"],
     ["3-E-4", 3, "Build tools to measure and improve compliance"],
     ["3-E-5", 4, "Resolve issues raised in supply management audits"],
-    ["3-E-6", 4, "Respond to shifting demand and other sources of instability"],
+    ["3-E-6", 4, "Adapt when demand swings or other disruptions hit"],
     ["3-E-7", 4, "Monitor supplier risks, including subcontractors"],
-    ["3-E-8", 4, "Investigate and address fraud and noncompliance"]] },
+    ["3-E-8", 4, "Look into suspected fraud or rule-breaking and fix it"]] },
   { id: "LF", exam: "leadership", name: "Environmental, Social and Governance", q: 18, color: "#0f7c8c", tasks: [
-    ["3-F-1", 3, "Create a code of conduct for the organization and suppliers"],
-    ["3-F-2", 3, "Develop or run a supplier diversity program"],
+    ["3-F-1", 3, "Write the conduct standards employees and suppliers must follow"],
+    ["3-F-2", 3, "Build or run a program that widens the supplier pool"],
     ["3-F-3", 3, "Establish sustainability and environmental programs"],
-    ["3-F-4", 3, "Promote health, safety and sustainability in the supply chain"],
+    ["3-F-4", 3, "Advance safety, wellbeing and sustainability across the supply chain"],
     ["3-F-5", 3, "Put anti-discrimination and anti-harassment policies in place"],
     ["3-F-6", 3, "Run social responsibility and community outreach programs"]] }
 );
@@ -4495,9 +4495,9 @@ AFTER.glossary = () => {
 // ---------- ABOUT ----------
 VIEWS.about = () => `<h1>About this lab</h1>
 <div class="sheet"><h2 style="margin-top:0">What it is</h2><p>A free, open study tool for ISM's CPSM certification, covering all three exams: <b>Supply Management Core</b>, <b>Supply Management Integration</b> and <b>Supply Management Leadership</b>. Lessons, questions, flashcards, case and math drills are original work written for this project. They are mapped to the task list and question counts in ISM's Certification Candidate Handbook (last updated August 2026), which reflects the updated CPSM exams ISM launched in fall 2026.</p>
-<p><b>Not affiliated with ISM.</b> CPSM and Certified Professional in Supply Management are registered marks of the Institute for Supply Management. Nothing here is an ISM exam question or a reconstruction of one. ISM keeps exam content confidential and rotates exam forms; anyone selling "real exam questions" is selling brain dumps that break ISM's candidate rules. Before you book, confirm current exam details on ismworld.org.</p></div>
+<p><b>Not affiliated with ISM or ICC.</b> ISM®, CPSM® and Certified Professional in Supply Management® are registered marks of the Institute for Supply Management, which also owns the PMI® and ISM Report On Business® marks. Incoterms® is a trademark of the International Chamber of Commerce (ICC); the rules are described here in original words, not reproduced. Other names are used only to identify the organizations and standards they belong to. No endorsement by any of them is implied. Nothing here is an ISM exam question or a reconstruction of one. ISM keeps exam content confidential and rotates exam forms; anyone selling "real exam questions" is selling brain dumps that break ISM's candidate rules. Before you book, confirm current exam details on ismworld.org.</p></div>
 <div class="sheet"><h2 style="margin-top:0">Sources used to build it</h2><ul>
-<li><a href="https://www.ismworld.org/globalassets/pub/docs/certification--handbook2.pdf" target="_blank" rel="noopener">ISM Certification Candidate Handbook (Aug 2026)</a>: blueprint sections, task numbers and question counts. Task descriptions are paraphrased.</li>
+<li><a href="https://www.ismworld.org/globalassets/pub/docs/certification--handbook2.pdf" target="_blank" rel="noopener">ISM Certification Candidate Handbook (Aug 2026)</a>: blueprint sections, task numbers and question counts. Task descriptions are our own wording.</li>
 <li><a href="https://www.law.cornell.edu/ucc/2" target="_blank" rel="noopener">UCC Article 2 (Cornell LII)</a> and the <a href="https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg" target="_blank" rel="noopener">CISG (UNCITRAL)</a> for contract law points.</li>
 <li><a href="https://webarchive.library.unt.edu/web/20161018225651/http://www.acq.osd.mil/dpap/cpic/cp/contract_pricing_reference_guides.html" target="_blank" rel="noopener">Contract Pricing Reference Guides</a> (U.S. government, public domain) for price/cost analysis and learning curves.</li>
 <li><a href="https://www.bls.gov/ppi/" target="_blank" rel="noopener">BLS Producer Price Index</a> for index-based pricing.</li>

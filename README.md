@@ -55,12 +55,12 @@ See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for how to report errors and add 
 
 ## Copyright approach
 - No ISM exam questions are used or reconstructed. ISM keeps exam content confidential, and "real question" dumps break its candidate rules.
-- From ISM's public handbook, the tool uses only the blueprint structure (section names, task numbers and question counts). Task descriptions are paraphrased.
+- From ISM's public handbook, the tool uses only the blueprint structure (section names, task numbers and question counts). Task descriptions are our own wording, checked so that none shares more than three consecutive words with ISM's text.
 - Teaching content is original. Facts were checked against primary or public-domain sources such as UCC Article 2 (Cornell LII), the CISG (UNCITRAL), ICC's Incoterms page, BLS index documentation, the U.S. Contract Pricing Reference Guides, the GHG Protocol and the Federal Register.
 - Open textbooks with NonCommercial licenses are linked as further reading only. Their text was not copied or used to generate content.
 - Kestrel Manufacturing Co. and everyone in the case are fictional.
 
-CPSM and Certified Professional in Supply Management are registered marks of the Institute for Supply Management. This project is not affiliated with or endorsed by ISM. It is study material, not legal, tax or financial advice.
+ISM®, CPSM® and Certified Professional in Supply Management® are registered marks of the Institute for Supply Management, which also owns the PMI® and ISM Report On Business® marks. Incoterms® is a trademark of the International Chamber of Commerce (ICC); the rules are described here in original words, not reproduced. Other names are used only to identify the organizations and standards they belong to. No endorsement by any of them is implied. This project is not affiliated with ISM or ICC. It is study material, not legal, tax or financial advice.
 
 ## License
 Content (lessons, questions, cards, case, cheat sheets): CC BY-SA 4.0. Code: MIT. See `LICENSE`.
